@@ -1,6 +1,6 @@
 Name:           mechanix-wallpapers
 Version:        0.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Mechanix Lock Screen Wallpapers
 License:        MIT
 URL:            https://github.com/mecha/mechanix-wallpapers
@@ -23,4 +23,4 @@ cp -r wallpapers/* %{buildroot}/usr/share/backgrounds/lock-screen/
 
 %changelog
 * Thu Jan 22 2026 Dhruveshb <[Dhruveshb@mechasystems.com]> - 0.1-1
-- Initial release
+- Wallpapers added
